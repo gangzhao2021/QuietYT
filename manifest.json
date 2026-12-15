@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "QuietYT · YouTube 广告助手",
+  "version": "1.0.0",
+  "description": "隐藏 YouTube 页面广告，自动点击跳过按钮，可选加速播放广告。",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "QuietYT 广告助手" },
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_start"
+  }]
+}
